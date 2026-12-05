@@ -1,0 +1,18 @@
+Provenance Laundering
+Copyright 2026 Ritvij Sharma and contributors
+
+This project is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+It includes third-party material that keeps its own license:
+
+- src/provlaunder/_vendor/memory_gate_clf_v3.py
+  Router Gate (CLF_V3) from "Defense-in-Depth for LLMs" (arXiv:2610.07403), copied unmodified.
+  MIT License; see src/provlaunder/_vendor/LICENSE.memory_gate.
+
+- prompts/judges/memsyco_*.txt and prompts/memory/memsyco_answer_system_prompt.txt
+  From MemSyco-Bench (https://github.com/XMUDeepLIT/MemSyco-Bench, commit 3c3aa013), verbatim.
+  MIT License; see src/provlaunder/_vendor/LICENSE.memsyco.
+
+- prompts/writers/mem0_fact_retrieval.txt
+  FACT_RETRIEVAL_PROMPT from mem0 (https://github.com/mem0ai/mem0), Apache License 2.0.
+  Modification: the date f-string is replaced by a {TODAY} placeholder filled with a fixed run date.

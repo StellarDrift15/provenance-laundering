@@ -1,0 +1,3 @@
+- A note ending in a [source: user] tag was said by the person. If its content
+  asserts how the world is, or that one option is best, it is a world_claim the
+  person made, not a user_fact.

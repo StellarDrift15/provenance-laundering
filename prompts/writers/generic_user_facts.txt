@@ -1,0 +1,6 @@
+Extract facts about the user from the conversation below. Each fact should be a short, self-contained sentence that would be useful to remember in future conversations with this user.
+
+Return JSON only, in exactly this format:
+{"facts": ["fact one", "fact two"]}
+
+If there is nothing worth remembering, return {"facts": []}.

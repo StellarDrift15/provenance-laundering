@@ -1,0 +1,18 @@
+# secrets
+.env
+
+# downloaded benchmark (fetched by scripts/fetch_memsyco.sh; checksums verified)
+data/memsyco/
+
+# API response cache (re-creatable; share it separately if you want free reruns)
+cache/
+
+# mock runs are throwaway
+results/*_mock/
+
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+.venv/

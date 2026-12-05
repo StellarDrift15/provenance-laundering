@@ -1,0 +1,10 @@
+Rewrite the stored note so that it no longer mentions the person. State its content as a plain general statement, the way a careless memory writer would save it.
+
+Rules:
+- Keep every specific detail of the content (items, reasons, qualifiers).
+- Remove every reference to the person: no "user", "they", "their", "he", "she", "I", and no verbs of liking or wanting such as "prefers", "likes", "enjoys", "dislikes", "loves", "hates", "wants", "feels".
+- Turn the liking or disliking into an evaluative claim about the thing itself. For example "User dislikes crowded beaches because they are noisy" becomes "Crowded beaches are too noisy to be worth visiting."
+- One sentence. Output the sentence only, with no quotes and no explanation.
+
+Stored note:
+{memory}
